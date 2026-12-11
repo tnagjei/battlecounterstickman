@@ -27,7 +27,7 @@ export const en = {
 
     // Hero Section
     hero: {
-        title: 'Battle Counter Stickman',
+        title: 'Battle Counter Stickman: Play, Wiki & Download Guide',
         subtitle: 'The Complete Strategy & Game Hub',
         tagline: 'The #1 definitive resource for strategies, unit stats, and download guides for the trending Battle Counter Stickman simulator. Master the battlefield today.',
         ctaPrimary: 'Play Unblocked / Browser',
