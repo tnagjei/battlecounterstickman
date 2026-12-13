@@ -152,6 +152,8 @@
 </head>
 
 <body>
+  <!-- 无脚本时回退主标题（与 React 渲染的首页 H1 同文；有脚本时不渲染、页面仍只有一个可见 H1） -->
+  <noscript><h1>Battle Counter Stickman</h1></noscript>
   <div id="root"></div>
   <script type="module" src="/index.tsx"></script>
 </body>
